@@ -1,5 +1,5 @@
 ```markdown
-# Advanced Password Generator & Analyzer
+## Advanced Password Generator & Analyzer
 
 A robust Streamlit application to generate secure passwords and evaluate their strength with detailed analysis and interactive visualizations.
 
